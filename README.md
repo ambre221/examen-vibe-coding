@@ -1,9 +1,8 @@
 # Examen · La Rustine
 
-[Votre prénom et votre nom]
+Ambre SCHLATTER 
 
-**Mon site en ligne** : [l'adresse de votre site GitHub Pages]
-
+**Mon site en ligne** :https://ambre221.github.io/examen-vibe-coding/
 ---
 
 Examen du cours **Vibe coding et collaboration** (UX UI 2e année · L'École de design Nantes Atlantique · Media Design lab).
