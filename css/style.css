@@ -1,72 +1,241 @@
+:root {
+  color-scheme: light;
+  --text: #616161;
+  --heading: #29231d;
+  --background: #ffffff;
+  --surface: #fffaf4;
+  --border: #e6d5c1;
+  --accent: #bc7320;
+  --accent-ink: #70420e;
+  --focus: #603900;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 1rem;
+}
+
 body {
-  background: #d9d9d9;
-  font-family: "Times New Roman", serif;
-  font-size: 13px;
-  color: #777777;
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
-.page {
-  background: #eeeeee;
-  border: 3px double #999999;
+.site-header {
+  padding: 1.5rem 1rem 1rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
 }
 
-.bandeau {
-  background: #ff6600;
-  padding: 20px;
-  text-align: center;
-}
-
-.gros-titre {
-  font-family: "Comic Sans MS", cursive;
-  font-size: 30px;
-  color: #ffcc00;
-}
-
-.sous-titre {
-  font-size: 11px;
-  color: #ffe0c0;
-  font-style: italic;
-}
-
-.colonne-gauche {
-  vertical-align: top;
-  background: #cccccc;
-  padding: 10px;
-}
-
-.menu-titre {
-  font-weight: bold;
-  text-decoration: underline;
-}
-
-.colonne-droite {
-  vertical-align: top;
-  padding: 10px 20px;
-  text-align: justify;
-}
-
-.titre {
-  font-size: 16px;
-  font-weight: bold;
-  color: #ff6600;
-  margin-top: 15px;
-}
-
-.petit {
-  font-size: 10px;
-}
-
-a {
-  color: #999999;
+.brand {
+  display: inline-block;
+  color: var(--heading);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
   text-decoration: none;
 }
 
-a:focus {
-  outline: none;
+.tagline {
+  margin: 0.35rem 0 1rem;
 }
 
-.pied {
-  font-size: 10px;
-  text-align: center;
-  padding: 5px;
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.site-nav a,
+a {
+  color: var(--accent-ink);
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 0.12em;
+  text-underline-offset: 0.2em;
+}
+
+.site-nav a {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  padding: 0.45rem 0.7rem;
+  border-radius: 0.35rem;
+}
+
+.site-nav a:hover,
+a:hover {
+  text-decoration-thickness: 0.18em;
+}
+
+.site-nav .nav-featured,
+.button {
+  border: 2px solid var(--accent);
+  background: var(--accent);
+  color: #17110b;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-nav .nav-featured:hover,
+.button:hover {
+  background: #e9b875;
+}
+
+.page-content,
+.infos {
+  width: min(100% - 2rem, 68rem);
+  margin-inline: auto;
+}
+
+.infos {
+  padding-block: 2rem;
+}
+
+.section {
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 1rem;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--heading);
+  line-height: 1.25;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+.card,
+.hours-card {
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  background: var(--surface);
+}
+
+.used-bikes {
+  margin-top: 1.5rem;
+}
+
+.hours-card {
+  border-left: 0.4rem solid var(--accent);
+}
+
+.hours-list,
+.price-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hours-list li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.hours-list strong {
+  color: var(--heading);
+}
+
+.closed-days {
+  margin-top: 1rem;
+  font-weight: 700;
+}
+
+.hours-card > p:last-child {
+  margin-bottom: 0;
+}
+
+.practical-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.price-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.price-list li strong {
+  flex: 0 0 auto;
+  color: var(--heading);
+  text-align: right;
+}
+
+.price-list + p {
+  margin: 1rem 0 0;
+}
+
+address {
+  margin-bottom: 1rem;
+  font-style: normal;
+}
+
+.more-info {
+  margin: 1rem 0 0;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 1rem;
+  border-radius: 0.35rem;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+@media (min-width: 46rem) {
+  .site-header {
+    padding-inline: max(2rem, calc((100% - 68rem) / 2));
+  }
+
+  .site-nav {
+    gap: 0.75rem;
+  }
+
+  .section {
+    padding-block: 2.5rem;
+  }
+
+  .practical-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
