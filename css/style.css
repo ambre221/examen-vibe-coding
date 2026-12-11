@@ -88,9 +88,14 @@ a:hover {
   background: #e9b875;
 }
 
-.page-content {
+.page-content,
+.infos {
   width: min(100% - 2rem, 68rem);
   margin-inline: auto;
+}
+
+.infos {
+  padding-block: 2rem;
 }
 
 .section {
