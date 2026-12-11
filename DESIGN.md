@@ -8,18 +8,18 @@
 - Ce qu'elle doit pouvoir faire ensuite : Comprendre le fonctionnement de l'association, découvrir les services proposés (réparation, vélos d'occasion, remise en selle) et trouver facilement l'adresse et les coordonnées du magasin
 
 ## Couleurs
-- Texte : À compléter (code hexadécimal, par exemple #1A1A1A)
-- Fond : À compléter
-- Accent (liens, boutons) : À compléter
+- Texte : #616161 (code hexadécimal, par exemple #1A1A1A)
+- Fond : #FFFFFF
+- Accent (liens, boutons) : #BC7320
 
 ## Typographie
-- Police : À compléter
-- Taille minimale du texte : À compléter
+- Police : Georgia
+- Taille minimale du texte : 16 px
 
 ## Ton
-- Tutoiement ou vouvoiement, style des phrases : À compléter
+- Tutoiement ou vouvoiement, style des phrases : Vouvoiement.Des phrases simples, courtes et faciles à comprendre. Un vocabulaire rassurant qui donne envie de participer, même sans connaissances en mécanique.
 
 ## Ordre de la page d'accueil
-1. À compléter
-2. À compléter
-3. À compléter
+1. Informations essentielles
+2. Les services et le fonctionnement
+3. Informations pratiques et contact
