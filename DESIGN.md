@@ -20,6 +20,6 @@
 - Tutoiement ou vouvoiement, style des phrases : Vouvoiement.Des phrases simples, courtes et faciles à comprendre. Un vocabulaire rassurant qui donne envie de participer, même sans connaissances en mécanique.
 
 ## Ordre de la page d'accueil
-1. Informations essentielles
-2. Les services et le fonctionnement
-3. Informations pratiques et contact
+1. Qui sommes nous ? ( avec vélo d'occasion aussi)
+2. Infos pratiques(horraire, tarif, nous trouver)
+3. Remise en celle / Devenir bénévole
